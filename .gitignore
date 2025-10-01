@@ -1,0 +1,22 @@
+.env.local
+.env
+# virtualenvs
+.venv/
+venv/
+**/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
